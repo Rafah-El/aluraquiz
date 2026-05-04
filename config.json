@@ -1,0 +1,27 @@
+{
+  "questions": [
+    {
+      "image": "/images/bg.png",
+      "title": "Quando foi lançado o primeiro filme do homem de ferro?",
+      "description": "Considere somente os filmes novos da Marvel",
+      "alternatives": [
+        "2020",
+        "2019",
+        "2015",
+        "2008"
+      ],
+      "answer": "2008"
+    },
+    {
+      "image": "/images/bg.png",
+      "title": "Qual editor de código o Tony Stark usa?",
+      "description": "Considere somente os filmes novos da Marvel",
+      "alternatives": [
+        "VS Code",
+        "IntelliJ",
+        "Holograma mágico"
+      ],
+      "answer": "Holograma mágico"
+    }
+  ]
+}
